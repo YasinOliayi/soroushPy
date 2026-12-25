@@ -1,4 +1,4 @@
-site_name: soroushpy Documentation.
+site_name: soroushpy Documentation
 
 nav:
   - Home: index.md
