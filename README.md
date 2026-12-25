@@ -41,6 +41,7 @@ asyncio.run(client.run())
 
 - [GitHub Repository](https://github.com/YasinOliayi/soroushPy)
 - [Pypi Page](https://pypi.org/project/soroushPy/)
+- [Documentation](https://yasinoliayi.github.io/soroushPy/)
 
 ## License
 
