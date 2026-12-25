@@ -1,0 +1,2278 @@
+
+<!doctype html>
+<html lang="fa" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../keyboards/">
+      
+      
+        <link rel="next" href="../exceptions/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>State Manager - soroushpy Documentation.</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="rtl" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#memorystorage" class="md-skip">
+          پرش به محتویات
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="سرتیتر">
+    <a href=".." title="soroushpy Documentation." class="md-header__button md-logo" aria-label="soroushpy Documentation." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            soroushpy Documentation.
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              State Manager
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="cyan"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="زبانه‌ها" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../methods/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Methods
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../models/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Models
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../conditions/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Conditions
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../keyboards/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Keyboards
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  State Manager
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../exceptions/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Exceptions
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="هدایت" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="soroushpy Documentation." class="md-nav__button md-logo" aria-label="soroushpy Documentation." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    soroushpy Documentation.
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conditions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conditions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../keyboards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State Manager
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="فهرست موضوعات">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فهرست موضوعات
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#memorystorage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MemoryStorage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MemoryStorage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        change_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clear_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clear_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expire" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expire
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#persist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        persist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_ttl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_ttl
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redisstorage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RedisStorage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RedisStorage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exists_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expire_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expire
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#persist_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        persist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_ttl_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_ttl
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hset
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hset_many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hset_many
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hget
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hgetall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hgetall
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hdel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hdel
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hexists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hexists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hkeys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hkeys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hlen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hlen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exceptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exceptions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="فهرست موضوعات">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فهرست موضوعات
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#memorystorage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MemoryStorage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MemoryStorage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        change_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clear_data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clear_data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expire" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expire
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#persist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        persist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_ttl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_ttl
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redisstorage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RedisStorage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RedisStorage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exists_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expire_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        expire
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#persist_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        persist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_ttl_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_ttl
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hset
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hset_many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hset_many
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hget
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hgetall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hgetall
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hdel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hdel
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hexists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hexists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hkeys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hkeys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hlen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        hlen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>State Manager</h1>
+
+<h2 id="memorystorage"><strong>MemoryStorage</strong></h2>
+<p>پیاده‌سازی حافظه‌ای (In-Memory) برای مدیریت وضعیت (State) کاربران یا چت‌ها در <code>soroushpy</code>. این کلاس داده‌ها را به‌صورت Thread-Safe با <code>threading.Lock</code> در حافظه نگه‌داری می‌کند، از انقضای زمانی (<code>ttl</code>) و داده‌های جانبی (<code>data</code>) با کپی مستقل پشتیبانی می‌کند و یک ترد پس‌زمینه (<code>daemon</code>) برای پاک‌سازی دوره‌ای کلیدهای منقضی‌شده اجرا می‌کند.</p>
+<hr />
+<h3 id="set"><strong>set</strong></h3>
+<p>مقدار وضعیت، زمان انقضای اختیاری و داده‌های جانبی یک کلید را ذخیره یا بازنویسی می‌کند و در صورت نیاز ترد پاک‌ساز پس‌زمینه را راه‌اندازی می‌کند. اگر <code>ttl</code> مقدار داده شود و صفر یا منفی باشد، استثنای <code>ValueError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید یکتای وضعیت.</td>
+</tr>
+<tr>
+<td>value</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مقدار وضعیت.</td>
+</tr>
+<tr>
+<td>ttl</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - مدت اعتبار بر حسب ثانیه (باید مثبت باشد). مقدار پیش‌فرض <code>None</code> است.</td>
+</tr>
+<tr>
+<td>data</td>
+<td><code>dict[str, Any] \| None</code></td>
+<td><strong>اختیاری</strong> - دیکشنری داده‌های جانبی مرتبط با کلید. مقدار پیش‌فرض <code>None</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت ذخیره موفق <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="get"><strong>get</strong></h3>
+<p>مقدار رشته‌ای ذخیره‌شده برای یک کلید را برمی‌گرداند. اگر کلید وجود نداشته باشد یا منقضی شده باشد، آن را حذف و <code>None</code> برمی‌گرداند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>str | None</code></p>
+<p>مقدار وضعیت یا در صورت نبودن/انقضا <code>None</code>.</p>
+<hr />
+<h3 id="get_data"><strong>get_data</strong></h3>
+<p>یک کپی عمیق (<code>copy.deepcopy</code>) از دیکشنری داده‌های جانبی مرتبط با کلید برمی‌گرداند تا تغییرات بیرونی روی داده اصلی اثر نگذارند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>dict[str, Any] | None</code></p>
+<p>کپی دیکشنری داده‌ها یا در صورت نبودن/انقضای کلید <code>None</code>.</p>
+<hr />
+<h3 id="change_data"><strong>change_data</strong></h3>
+<p>فیلدهای مشخص‌شده را در دیکشنری داده‌های جانبی یک کلید معتبر اضافه یا به‌روزرسانی می‌کند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>**fields</td>
+<td><code>Any</code></td>
+<td><strong>اختیاری</strong> - جفت کلید و مقدارهایی که باید به <code>data</code> اضافه یا جایگزین شوند.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت وجود کلید معتبر <code>True</code> و در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="delete_data"><strong>delete_data</strong></h3>
+<p>فیلدهای مشخص‌شده را از دیکشنری داده‌های جانبی یک کلید معتبر حذف می‌کند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>*fields</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - نام فیلدهایی که باید حذف شوند.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>int | None</code></p>
+<p>تعداد فیلدهای حذف‌شده یا در صورت نبودن/انقضای کلید <code>None</code>.</p>
+<hr />
+<h3 id="clear_data"><strong>clear_data</strong></h3>
+<p>تمام محتوای دیکشنری داده‌های جانبی یک کلید معتبر را پاک می‌کند (خودِ کلید و <code>value</code> باقی می‌مانند).</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت وجود کلید معتبر <code>True</code> و در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="delete"><strong>delete</strong></h3>
+<p>کلید و تمام اطلاعات مرتبط با آن (<code>value</code>، <code>expire_at</code> و <code>data</code>) را از حافظه حذف می‌کند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت حذف موفق <code>True</code> و در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="exists"><strong>exists</strong></h3>
+<p>بررسی می‌کند که کلید در حافظه وجود دارد و منقضی نشده است یا خیر.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p><code>True</code> در صورت معتبر بودن کلید، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="update"><strong>update</strong></h3>
+<p>مقدار (<code>value</code>) یک کلید معتبر را بدون تغییر زمان انقضا و داده‌های جانبی به‌روزرسانی می‌کند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>new_value</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مقدار جدید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت به‌روزرسانی موفق <code>True</code> و در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="expire"><strong>expire</strong></h3>
+<p>زمان انقضای جدیدی (<code>ttl</code>) برای یک کلید موجود تنظیم می‌کند. اگر <code>ttl</code> صفر یا منفی باشد، استثنای <code>ValueError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>ttl</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - مدت اعتبار جدید بر حسب ثانیه (باید مثبت باشد).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت وجود کلید <code>True</code> و در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="persist"><strong>persist</strong></h3>
+<p>انقضای زمانی یک کلید را حذف می‌کند تا دائمی شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت تبدیل موفق به حالت دائمی <code>True</code>؛ اگر کلید وجود نداشته باشد، منقضی شده باشد یا از قبل دائمی باشد <code>False</code>.</p>
+<hr />
+<h3 id="get_ttl"><strong>get_ttl</strong></h3>
+<p>زمان باقی‌مانده تا انقضای کلید را بر حسب ثانیه برمی‌گرداند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>int</code></p>
+<p>زمان باقی‌مانده بر حسب ثانیه؛ <code>-1</code> برای کلید بدون انقضا و <code>-2</code> برای کلید ناموجود یا منقضی‌شده.</p>
+<hr />
+<h2 id="_1">مثال استفاده</h2>
+<div class="language-python highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">Update</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.conditions</span><span class="w"> </span><span class="kn">import</span> <span class="n">equals</span><span class="p">,</span> <span class="n">at_state</span><span class="p">,</span> <span class="n">text</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.state_manager</span><span class="w"> </span><span class="kn">import</span> <span class="n">MemoryStorage</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="n">app</span> <span class="o">=</span> <span class="n">Client</span><span class="p">(</span><span class="s2">"BOT_TOKEN"</span><span class="p">)</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="n">manager</span> <span class="o">=</span> <span class="n">MemoryStorage</span><span class="p">()</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">equals</span><span class="p">(</span><span class="s2">"/cancel"</span><span class="p">))</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">cancel_handler</span><span class="p">(</span><span class="n">update</span><span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="k">if</span> <span class="n">manager</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">):</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>        <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="s2">"The operation was canceled."</span><span class="p">)</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    <span class="k">else</span><span class="p">:</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>        <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="s2">"There is nothing to cancel."</span><span class="p">)</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">equals</span><span class="p">(</span><span class="s2">"/start"</span><span class="p">))</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">start_handler</span><span class="p">(</span><span class="n">update</span><span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>    <span class="n">manager</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">,</span> <span class="s2">"waiting_for_email"</span><span class="p">,</span> <span class="n">ttl</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>        <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+<a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>        <span class="s2">"Please send your email. Send /cancel to stop."</span><span class="p">,</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>    <span class="p">)</span>
+<a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>
+<a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>
+<a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">at_state</span><span class="p">(</span><span class="n">manager</span><span class="p">,</span> <span class="s2">"waiting_for_email"</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">text</span><span class="p">)</span>
+<a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">email_handler</span><span class="p">(</span><span class="n">update</span><span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>
+<a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>    <span class="n">manager</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">,</span> <span class="s2">"waiting_for_age"</span><span class="p">,</span> <span class="n">data</span><span class="o">=</span><span class="p">{</span><span class="s2">"email"</span><span class="p">:</span> <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">text</span><span class="p">},</span> <span class="n">ttl</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+<a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="s2">"Thanks. Now send your age."</span><span class="p">)</span>
+<a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>
+<a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>
+<a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">at_state</span><span class="p">(</span><span class="n">manager</span><span class="p">,</span> <span class="s2">"waiting_for_age"</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">text</span><span class="p">)</span>
+<a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">age_handler</span><span class="p">(</span><span class="n">update</span><span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>
+<a id="__codelineno-0-39" name="__codelineno-0-39" href="#__codelineno-0-39"></a>    <span class="n">manager</span><span class="o">.</span><span class="n">change_data</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">,</span> <span class="n">age</span><span class="o">=</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">text</span><span class="p">)</span>
+<a id="__codelineno-0-40" name="__codelineno-0-40" href="#__codelineno-0-40"></a>    <span class="n">info</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">get_data</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">)</span>
+<a id="__codelineno-0-41" name="__codelineno-0-41" href="#__codelineno-0-41"></a>    <span class="n">manager</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">user_id</span><span class="p">)</span>
+<a id="__codelineno-0-42" name="__codelineno-0-42" href="#__codelineno-0-42"></a>
+<a id="__codelineno-0-43" name="__codelineno-0-43" href="#__codelineno-0-43"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span>
+<a id="__codelineno-0-44" name="__codelineno-0-44" href="#__codelineno-0-44"></a>        <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+<a id="__codelineno-0-45" name="__codelineno-0-45" href="#__codelineno-0-45"></a>        <span class="sa">f</span><span class="s2">"Your information:</span><span class="se">\n\n</span><span class="s2">Email: </span><span class="si">{</span><span class="n">info</span><span class="p">[</span><span class="s1">'email'</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="s2">Age: </span><span class="si">{</span><span class="n">info</span><span class="p">[</span><span class="s1">'age'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+<a id="__codelineno-0-46" name="__codelineno-0-46" href="#__codelineno-0-46"></a>    <span class="p">)</span>
+<a id="__codelineno-0-47" name="__codelineno-0-47" href="#__codelineno-0-47"></a>
+<a id="__codelineno-0-48" name="__codelineno-0-48" href="#__codelineno-0-48"></a>
+<a id="__codelineno-0-49" name="__codelineno-0-49" href="#__codelineno-0-49"></a><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">())</span>
+</code></pre></div>
+<hr />
+<blockquote>
+<p><strong>بخش دوم — <code>RedisStorage</code> (ناهمگام / خارجی):</strong> این بخش به معرفی پیاده‌سازی ناهمگام مبتنی بر Redis می‌پردازد؛ تمامی عملیات‌ها با <code>await</code> و روی سرور خارجی اجرا می‌شوند (در مقابل <code>MemoryStorage</code> که به‌صورت همگام و در حافظه محلی پردازش نگهداری می‌شود).</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th><code>MemoryStorage</code></th>
+<th><code>RedisStorage</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الگوی اجرا</td>
+<td>همگام (<code>Sync</code>)</td>
+<td>ناهمگام (<code>Async</code>)</td>
+</tr>
+<tr>
+<td>محل ذخیره‌سازی</td>
+<td>حافظه محلی (RAM) پردازش</td>
+<td>سرور خارجی Redis</td>
+</tr>
+<tr>
+<td>مدیریت داده‌های جانبی</td>
+<td>دیکشنری توکار همراه با <code>deepcopy</code></td>
+<td>ساختار Hash در Redis (<code>hset</code>, <code>hgetall</code>, ...)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="redisstorage"><strong>RedisStorage</strong></h2>
+<p>پیاده‌سازی ناهمگام (Async) برای مدیریت وضعیت با Redis در <code>soroushpy</code>. این کلاس از <code>redis.asyncio</code> با <code>decode_responses=True</code> استفاده می‌کند، خطاهای کلاینت Redis را به <code>RedisError</code> نگاشت می‌دهد و علاوه بر کلیدهای ساده، از Hashها برای ذخیره داده‌های ساختاریافته پشتیبانی می‌کند.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر سازنده</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>url</code></td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - آدرس اتصال Redis. در صورت نامعتبر بودن URL یا پیکربندی، <code>RedisError</code> می‌دهد.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="ping"><strong>ping</strong></h3>
+<p>سلامت و دسترسی به سرور Redis را بررسی می‌کند. در صورت بروز خطای Redis یا شبکه، استثنا پرتاب نمی‌کند و <code>False</code> برمی‌گرداند.</p>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p><code>True</code> در صورت پاسخ موفق، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="set_1"><strong>set</strong></h3>
+<p>مقدار کلید را با زمان انقضای اختیاری (<code>ex</code>) ذخیره یا بازنویسی می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>value</td>
+<td><code>str \| int \| float</code></td>
+<td><strong>اجباری</strong> - مقدار وضعیت.</td>
+</tr>
+<tr>
+<td>ttl</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - مدت اعتبار بر حسب ثانیه. مقدار پیش‌فرض <code>None</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت ذخیره موفق <code>True</code>، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="get_1"><strong>get</strong></h3>
+<p>مقدار رشته‌ای ذخیره‌شده برای کلید را برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>str | None</code></p>
+<p>مقدار کلید یا در صورت نبودن/انقضا <code>None</code>.</p>
+<hr />
+<h3 id="delete_1"><strong>delete</strong></h3>
+<p>کلید را از Redis حذف می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت حذف موفق <code>True</code>، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="exists_1"><strong>exists</strong></h3>
+<p>بررسی می‌کند که کلید در Redis وجود دارد یا خیر. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p><code>True</code> در صورت وجود کلید، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="update_1"><strong>update</strong></h3>
+<p>مقدار کلید را فقط در صورت وجود قبلی و با حفظ TTL فعلی به‌روزرسانی می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>new_value</td>
+<td><code>str \| int \| float</code></td>
+<td><strong>اجباری</strong> - مقدار جدید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت به‌روزرسانی موفق <code>True</code>، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="expire_1"><strong>expire</strong></h3>
+<p>زمان انقضای جدیدی برای کلید در Redis تنظیم می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+<tr>
+<td>ttl</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - مدت اعتبار بر حسب ثانیه.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت تنظیم موفق <code>True</code>، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="persist_1"><strong>persist</strong></h3>
+<p>انقضای زمانی کلید را حذف می‌کند تا دائمی شود. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت حذف موفق انقضا <code>True</code>، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="get_ttl_1"><strong>get_ttl</strong></h3>
+<p>زمان باقی‌مانده تا انقضای کلید را بر حسب ثانیه برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید وضعیت.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>int</code></p>
+<p>زمان باقی‌مانده بر حسب ثانیه؛ <code>-1</code> برای کلید بدون انقضا و <code>-2</code> برای کلید ناموجود.</p>
+<hr />
+<h3 id="hset"><strong>hset</strong></h3>
+<p>مقدار یک فیلد را در Hash مربوط به کلید ذخیره یا بازنویسی می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+<tr>
+<td>field</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - نام فیلد.</td>
+</tr>
+<tr>
+<td>value</td>
+<td><code>str \| int \| float</code></td>
+<td><strong>اجباری</strong> - مقدار فیلد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت انجام عملیات <code>True</code>.</p>
+<hr />
+<h3 id="hset_many"><strong>hset_many</strong></h3>
+<p>چند جفت فیلد و مقدار را هم‌زمان در Hash ذخیره می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+<tr>
+<td>mapping</td>
+<td><code>dict[str, str \| int \| float]</code></td>
+<td><strong>اجباری</strong> - نگاشت فیلدها به مقادیر.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p>در صورت انجام عملیات <code>True</code>.</p>
+<hr />
+<h3 id="hget"><strong>hget</strong></h3>
+<p>مقدار یک فیلد را از Hash برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+<tr>
+<td>field</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - نام فیلد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>str | None</code></p>
+<p>مقدار فیلد یا در صورت نبودن <code>None</code>.</p>
+<hr />
+<h3 id="hgetall"><strong>hgetall</strong></h3>
+<p>تمام فیلدها و مقادیر یک Hash را به‌صورت دیکشنری برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>dict[str, str]</code></p>
+<p>دیکشنری نگاشت فیلدها به مقادیر رشته‌ای.</p>
+<hr />
+<h3 id="hdel"><strong>hdel</strong></h3>
+<p>یک یا چند فیلد را از Hash حذف می‌کند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+<tr>
+<td>*fields</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - نام فیلدهایی که باید حذف شوند.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>int</code></p>
+<p>تعداد فیلدهای حذف‌شده.</p>
+<hr />
+<h3 id="hexists"><strong>hexists</strong></h3>
+<p>بررسی می‌کند که فیلد مشخص‌شده در Hash وجود دارد یا خیر. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+<tr>
+<td>field</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - نام فیلد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>bool</code></p>
+<p><code>True</code> در صورت وجود فیلد، در غیر این صورت <code>False</code>.</p>
+<hr />
+<h3 id="hkeys"><strong>hkeys</strong></h3>
+<p>لیست نام تمام فیلدهای یک Hash را برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>list[str]</code></p>
+<p>لیست کلیدهای موجود در Hash.</p>
+<hr />
+<h3 id="hlen"><strong>hlen</strong></h3>
+<p>تعداد فیلدهای موجود در Hash را برمی‌گرداند. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>key</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - کلید Hash.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong>
+<code>int</code></p>
+<p>تعداد فیلدهای Hash.</p>
+<hr />
+<h3 id="close"><strong>close</strong></h3>
+<p>اتصال کلاینت ناهمگام Redis را می‌بندد. در صورت بروز خطای Redis، استثنای <code>RedisError</code> می‌دهد.</p>
+<p><strong>خروجی:</strong>
+<code>None</code></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  برگشت به بالا
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="پاورقی" >
+        
+          
+          <a href="../keyboards/" class="md-footer__link md-footer__link--prev" aria-label="قبلی: Keyboards">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                قبلی
+              </span>
+              <div class="md-ellipsis">
+                Keyboards
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../exceptions/" class="md-footer__link md-footer__link--next" aria-label="بعدی: Exceptions">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                بعدی
+              </span>
+              <div class="md-ellipsis">
+                Exceptions
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u06a9\u067e\u06cc \u0634\u062f", "clipboard.copy": "\u06a9\u067e\u06cc \u06a9\u0631\u062f\u0646", "search.result.more.one": "1 \u0645\u0648\u0631\u062f \u062f\u06cc\u06af\u0631 \u062f\u0631 \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647", "search.result.more.other": "# \u0645\u0648\u0631\u062f \u062f\u06cc\u06af\u0631 \u062f\u0631 \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647", "search.result.none": "\u0633\u0646\u062f\u06cc \u06cc\u0627\u0641\u062a \u0646\u0634\u062f", "search.result.one": "1 \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f", "search.result.other": "# \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f", "search.result.placeholder": "\u0628\u0631\u0627\u06cc \u0634\u0631\u0648\u0639 \u062c\u0633\u062a\u062c\u0648 \u062a\u0627\u06cc\u067e \u06a9\u0646\u06cc\u062f", "search.result.term.missing": "\u0645\u0648\u062c\u0648\u062f \u0646\u06cc\u0633\u062a", "select.version": "\u0627\u0646\u062a\u062e\u0627\u0628 \u0648\u06cc\u0631\u0627\u06cc\u0634"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3037 @@
+
+<!doctype html>
+<html lang="fa" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../models/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Methods - soroushpy Documentation.</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="rtl" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#client" class="md-skip">
+          پرش به محتویات
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="سرتیتر">
+    <a href=".." title="soroushpy Documentation." class="md-header__button md-logo" aria-label="soroushpy Documentation." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            soroushpy Documentation.
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Methods
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="cyan"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="زبانه‌ها" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Methods
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../models/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Models
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../conditions/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Conditions
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../keyboards/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Keyboards
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../state_manager/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  State Manager
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../exceptions/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Exceptions
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="هدایت" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="soroushpy Documentation." class="md-nav__button md-logo" aria-label="soroushpy Documentation." data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    soroushpy Documentation.
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="فهرست موضوعات">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فهرست موضوعات
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#client_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        سازنده (Client)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رفتار ارسال درخواست‌ها
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        متدها
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="متدها">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#on_update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        on_update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#middleware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        middleware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="مثال استفاده">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_updates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_webhook_info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_webhook_info
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_me" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_me
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#log_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        log_out
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forward_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        forward_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        copy_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_photo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_photo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_audio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_video" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_video
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_animation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_voice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_voice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_video_note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_video_note
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_location" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_location
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_contact" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_contact
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#answer_callback_query" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        answer_callback_query
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_caption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_caption
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_reply_markup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_reply_markup
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_sticker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_sticker
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_media_group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_media_group
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_media
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        run
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conditions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conditions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../keyboards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keyboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../state_manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exceptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exceptions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="فهرست موضوعات">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فهرست موضوعات
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#client_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        سازنده (Client)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رفتار ارسال درخواست‌ها
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        متدها
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="متدها">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#on_update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        on_update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#middleware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        middleware
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="مثال استفاده">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_updates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_webhook_info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_webhook_info
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_me" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_me
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#log_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        log_out
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forward_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        forward_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        copy_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_photo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_photo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_audio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_audio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_document
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_video" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_video
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_animation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_animation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_voice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_voice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_video_note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_video_note
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_location" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_location
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_contact" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_contact
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#answer_callback_query" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        answer_callback_query
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_text
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_caption" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_caption
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_reply_markup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_reply_markup
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_sticker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_sticker
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send_media_group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        send_media_group
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_message_media" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        edit_message_media
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_my_commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_my_commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        run
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        مثال استفاده
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="client">Client</h1>
+<p>کلاس اصلی تعامل با Bot API سروش‌پلاس، مدیریت هندلرها، میان‌افزارها و ارسال درخواست‌ها در <code>soroushpy</code>.</p>
+<h2 id="client_1">سازنده (<code>Client</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>token</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - توکن ربات.</td>
+</tr>
+<tr>
+<td>global_queue_maxsize</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - حداکثر ظرفیت صف سراسری آپدیت‌ها (پیش‌فرض: <code>5000</code>).</td>
+</tr>
+<tr>
+<td>user_queue_maxsize</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - حداکثر ظرفیت صف هر کاربر (پیش‌فرض: <code>20</code>).</td>
+</tr>
+<tr>
+<td>log_level</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - سطح لاگ‌گیری (پیش‌فرض: <code>"INFO"</code>).</td>
+</tr>
+<tr>
+<td>limit</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - سقف ظرفیت توکن‌های rate limiter؛ بیشتر از این مقدار ذخیره نمی‌شود (پیش‌فرض: <code>100</code>).</td>
+</tr>
+<tr>
+<td>rate</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - سرعت تولید توکن در هر ثانیه (پیش‌فرض: <code>100</code>).</td>
+</tr>
+<tr>
+<td>use_webhook</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - فعال‌سازی حالت وب‌هوک به‌جای polling (پیش‌فرض: <code>False</code>).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_1">رفتار ارسال درخواست‌ها</h2>
+<ul>
+<li><strong><code>NetworkError</code></strong>: زمانی رخ می‌دهد که ارتباط HTTP با سرور شکست بخورد (مثلاً خطای شبکه، قطع اتصال یا timeout) یا بدنه پاسخ JSON معتبر نباشد و قابل خواندن نباشد.</li>
+<li><strong><code>APIError</code></strong>: زمانی رخ می‌دهد که درخواست به سرور رسیده باشد، اما پاسخ <code>ok</code> آن <code>True</code> نباشد؛ در این حالت خطا همراه با <code>error_code</code> و <code>description</code> برگردانده می‌شود.</li>
+</ul>
+<hr />
+<h2 id="_2">متدها</h2>
+<h3 id="on_update"><strong>on_update</strong></h3>
+<p>دکوراتور ثبت هندلر برای دریافت آپدیت‌ها.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>condition</td>
+<td><code>Any \| None</code></td>
+<td><strong>اختیاری</strong> - شرط فیلتر کردن آپدیت‌ها (پیش‌فرض: <code>None</code>).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="middleware"><strong>middleware</strong></h3>
+<p>دکوراتور ثبت میان‌افزار برای پردازش آپدیت‌ها پیش از رسیدن به هندلرها.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_3">مثال استفاده</h2>
+<div class="language-python highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">Update</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.conditions</span><span class="w"> </span><span class="kn">import</span> <span class="n">text</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">app</span> <span class="o">=</span> <span class="n">Client</span><span class="p">(</span><span class="s2">"BOT_TOKEN"</span><span class="p">)</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nd">@app</span><span class="o">.</span><span class="n">middleware</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">middleware1</span><span class="p">(</span><span class="n">update</span> <span class="p">:</span> <span class="n">Update</span><span class="p">,</span> <span class="n">call_next</span><span class="p">):</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"1"</span><span class="p">)</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="k">await</span> <span class="n">call_next</span><span class="p">()</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"2"</span><span class="p">)</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="nd">@app</span><span class="o">.</span><span class="n">middleware</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">middleware2</span><span class="p">(</span><span class="n">update</span> <span class="p">:</span> <span class="n">Update</span><span class="p">,</span> <span class="n">call_next</span><span class="p">):</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"3"</span><span class="p">)</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>    <span class="k">await</span> <span class="n">call_next</span><span class="p">()</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"4"</span><span class="p">)</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+<a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">update</span> <span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>
+<a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> 
+<a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>                           <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> 
+<a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>                           <span class="n">reply_to_message_id</span> <span class="o">=</span> <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">message_id</span><span class="p">)</span>
+<a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>
+<a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>
+<a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">())</span>
+</code></pre></div>
+<hr />
+<h3 id="get_updates"><strong>get_updates</strong></h3>
+<p>دریافت لیست آپدیت‌های جدید از سرور.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>offset</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - شناسه اولین آپدیت مورد انتظار.</td>
+</tr>
+<tr>
+<td>limit</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - حداکثر تعداد آپدیت‌های دریافتی.</td>
+</tr>
+<tr>
+<td>timeout</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - مهلت انتظار برای long polling به ثانیه.</td>
+</tr>
+<tr>
+<td>allowed_updates</td>
+<td><code>List \| None</code></td>
+<td><strong>اختیاری</strong> - لیست انواع آپدیت مجاز.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>List[Update]</code> — لیستی از اشیای <code>Update</code> دریافت‌شده از API را برمی‌گرداند.</p>
+<hr />
+<h3 id="set_webhook"><strong>set_webhook</strong></h3>
+<p>تنظیم آدرس وب‌هوک برای دریافت آپدیت‌ها.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>url</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - آدرس HTTPS وب‌هوک.</td>
+</tr>
+<tr>
+<td>certificate</td>
+<td><code>str \| None</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل گواهی عمومی.</td>
+</tr>
+<tr>
+<td>ip_address</td>
+<td><code>str \| None</code></td>
+<td><strong>اختیاری</strong> - آدرس IP ثابت سرور وب‌هوک.</td>
+</tr>
+<tr>
+<td>max_connections</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - حداکثر اتصالات هم‌زمان مجاز.</td>
+</tr>
+<tr>
+<td>allowed_updates</td>
+<td><code>List[str] \| None</code></td>
+<td><strong>اختیاری</strong> - لیست انواع آپدیت مجاز.</td>
+</tr>
+<tr>
+<td>drop_pending_updates</td>
+<td><code>bool \| None</code></td>
+<td><strong>اختیاری</strong> - حذف آپدیت‌های در انتظار پیشین.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت‌آمیز بودن تنظیم وب‌هوک، مقدار <code>True</code> را برمی‌گرداند.</p>
+<hr />
+<h3 id="delete_webhook"><strong>delete_webhook</strong></h3>
+<p>حذف وب‌هوک تنظیم‌شده برای ربات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>drop_pending_updates</td>
+<td><code>bool \| None</code></td>
+<td><strong>اختیاری</strong> - حذف آپدیت‌های در انتظار پیشین.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت، مقدار <code>True</code> را برمی‌گرداند.</p>
+<hr />
+<h3 id="get_webhook_info"><strong>get_webhook_info</strong></h3>
+<p>دریافت وضعیت فعلی وب‌هوک.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(ندارد)</strong></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>WebhookInfo</code> — اطلاعات وب‌هوک را برمی‌گرداند.</p>
+<hr />
+<h3 id="get_me"><strong>get_me</strong></h3>
+<p>دریافت اطلاعات ربات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(ندارد)</strong></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>User</code> — اطلاعات ربات را برمی‌گرداند.</p>
+<hr />
+<h3 id="log_out"><strong>log_out</strong></h3>
+<p>خروج از نشست فعلی ربات در سرور.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(ندارد)</strong></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت، مقدار <code>True</code> را برمی‌گرداند.</p>
+<hr />
+<h3 id="close"><strong>close</strong></h3>
+<p>بستن نشست ربات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(ندارد)</strong></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت، مقدار <code>True</code> را برمی‌گرداند.</p>
+<hr />
+<h3 id="send_message"><strong>send_message</strong></h3>
+<p>ارسال پیام متنی به چت.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>text</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - متن پیام.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str \| None</code></td>
+<td><strong>اختیاری</strong> - قالب‌بندی متن پیام.</td>
+</tr>
+<tr>
+<td>entities</td>
+<td><code>List[MessageEntity] \| None</code></td>
+<td><strong>اختیاری</strong> - لیست موجودیت‌های متنی برای قالب‌بندی بخش‌های مختلف پیام.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad] \| None</code></td>
+<td><strong>اختیاری</strong> - تنظیمات کیبورد یا حذف کیبورد.</td>
+</tr>
+<tr>
+<td>disable_web_page_preview</td>
+<td><code>bool \| None</code></td>
+<td><strong>اختیاری</strong> - غیرفعال کردن پیش‌نمایش لینک‌های موجود در پیام.</td>
+</tr>
+<tr>
+<td>reply_to_message_id</td>
+<td><code>int \| None</code></td>
+<td><strong>اختیاری</strong> - شناسه پیامی که پیام جدید به آن پاسخ می‌دهد.</td>
+</tr>
+<tr>
+<td>allow_sending_without_reply</td>
+<td><code>bool \| None</code></td>
+<td><strong>اختیاری</strong> - اجازه ارسال پیام حتی در صورت در دسترس نبودن پیام مرجع.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده را برمی‌گرداند.</p>
+<hr />
+<h3 id="forward_message"><strong>forward_message</strong></h3>
+<p>فوروارد کردن یک پیام از چتی به چت دیگر.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>from_chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مبدا.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - شناسه پیام موردنظر برای فوروارد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام فورواردشده را برمی‌گرداند.</p>
+<hr />
+<h3 id="copy_message"><strong>copy_message</strong></h3>
+<p>کپی کردن یک پیام از چتی به چت دیگر، بدون فوروارد کردن آن.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>from_chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مبدا.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - شناسه پیام موردنظر برای کپی.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str \| None</code></td>
+<td><strong>اختیاری</strong> - کپشن جدید برای پیام کپی‌شده.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str \| None</code></td>
+<td><strong>اختیاری</strong> - قالب‌بندی کپشن جدید.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity] \| None</code></td>
+<td><strong>اختیاری</strong> - لیست موجودیت‌های متنی برای قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad] \| None</code></td>
+<td><strong>اختیاری</strong> - تنظیمات کیبورد یا حذف کیبورد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>MessageId</code> — شیء حاوی شناسه پیام کپی‌شده را برمی‌گرداند.</p>
+<hr />
+<h3 id="send_photo"><strong>send_photo</strong></h3>
+<p>برای ارسال تصاویر به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>photo</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) تصویر.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی تصویر.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>list[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>photo</code> مسیر یک فایل محلی است یا <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_audio"><strong>send_audio</strong></h3>
+<p>برای ارسال فایل‌های صوتی استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>audio</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل صوتی محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) فایل صوتی.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی فایل صوتی.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>duration</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت زمان فایل صوتی بر حسب ثانیه.</td>
+</tr>
+<tr>
+<td>performer</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - نام اجراکننده فایل صوتی.</td>
+</tr>
+<tr>
+<td>title</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - عنوان یا نام قطعه صوتی.</td>
+</tr>
+<tr>
+<td>thumb</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل تصویر بندانگشتی (Thumbnail). فقط هنگام ارسال فایل محلی قابل استفاده است. تصویر باید به‌صورت فایل جدید آپلود شود.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>audio</code> و در صورت استفاده <code>thumb</code>، مسیر فایل محلی هستند یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_document"><strong>send_document</strong></h3>
+<p>برای ارسال فایل‌های مختلف به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>document</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) فایل.</td>
+</tr>
+<tr>
+<td>thumb</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل تصویر بندانگشتی (Thumbnail). فقط هنگام ارسال فایل محلی قابل استفاده است. تصویر باید به‌صورت فایل جدید آپلود شود.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی فایل.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>disable_content_type_detection</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - غیرفعال کردن تشخیص خودکار نوع محتوای فایل.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>document</code> و در صورت استفاده <code>thumb</code>، مسیر فایل محلی هستند یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_video"><strong>send_video</strong></h3>
+<p>برای ارسال ویدیو به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>video</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل ویدیویی محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) ویدیو.</td>
+</tr>
+<tr>
+<td>duration</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت زمان ویدیو بر حسب ثانیه.</td>
+</tr>
+<tr>
+<td>width</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - عرض ویدیو.</td>
+</tr>
+<tr>
+<td>height</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - ارتفاع ویدیو.</td>
+</tr>
+<tr>
+<td>thumb</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل تصویر بندانگشتی (Thumbnail). فقط هنگام ارسال فایل محلی قابل استفاده است.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی ویدیو.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>supports_streaming</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند ویدیو از پخش جریانی (Streaming) پشتیبانی می‌کند یا خیر.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>video</code> و در صورت استفاده <code>thumb</code>، مسیر فایل محلی هستند یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_animation"><strong>send_animation</strong></h3>
+<p>برای ارسال انیمیشن به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>animation</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل انیمیشن محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) انیمیشن.</td>
+</tr>
+<tr>
+<td>duration</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت زمان انیمیشن بر حسب ثانیه.</td>
+</tr>
+<tr>
+<td>width</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - عرض انیمیشن.</td>
+</tr>
+<tr>
+<td>height</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - ارتفاع انیمیشن.</td>
+</tr>
+<tr>
+<td>thumb</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل تصویر بندانگشتی (Thumbnail). فقط هنگام ارسال فایل محلی قابل استفاده است.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی انیمیشن.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>animation</code> و در صورت استفاده <code>thumb</code>، مسیر فایل محلی هستند یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_voice"><strong>send_voice</strong></h3>
+<p>برای ارسال پیام صوتی به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>voice</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل صوتی محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) فایل صوتی.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن توضیحی پیام صوتی.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های مشخص‌کننده قالب‌بندی بخش‌های مختلف کپشن.</td>
+</tr>
+<tr>
+<td>duration</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت زمان پیام صوتی بر حسب ثانیه.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>voice</code> مسیر فایل محلی است یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_video_note"><strong>send_video_note</strong></h3>
+<p>برای ارسال پیام ویدیویی دایره‌ای (Video Note) به چت موردنظر استفاده می‌شود. در صورت موفقیت، شیء <code>Message</code> بازگردانده می‌شود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه چت مقصد.</td>
+</tr>
+<tr>
+<td>video_note</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل ویدیویی محلی، شناسه فایل (<code>file_id</code>) یا آدرس اینترنتی (URL) ویدیو.</td>
+</tr>
+<tr>
+<td>duration</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت زمان ویدیو بر حسب ثانیه.</td>
+</tr>
+<tr>
+<td>length</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - طول ویدیو بر حسب پیکسل.</td>
+</tr>
+<tr>
+<td>thumb</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر فایل تصویر بندانگشتی (Thumbnail). فقط هنگام ارسال فایل محلی قابل استفاده است.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید یا تنظیمات رابط کاربری همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند مقدار <code>video_note</code> و در صورت استفاده <code>thumb</code>، مسیر فایل محلی هستند یا مقدار <code>file_id</code> یا URL. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_location"><strong>send_location</strong></h3>
+<p>ارسال موقعیت مکانی به یک گفتگو.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>latitude</td>
+<td><code>float</code></td>
+<td><strong>اجباری</strong> - عرض جغرافیایی.</td>
+</tr>
+<tr>
+<td>longitude</td>
+<td><code>float</code></td>
+<td><strong>اجباری</strong> - طول جغرافیایی.</td>
+</tr>
+<tr>
+<td>horizontal_accuracy</td>
+<td><code>float</code></td>
+<td><strong>اختیاری</strong> - دقت افقی موقعیت مکانی.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - کیبورد یا صفحه‌کلید همراه پیام.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_contact"><strong>send_contact</strong></h3>
+<p>ارسال اطلاعات یک مخاطب به گفتگو.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>phone_number</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - شماره تلفن مخاطب.</td>
+</tr>
+<tr>
+<td>first_name</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - نام مخاطب.</td>
+</tr>
+<tr>
+<td>last_name</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - نام خانوادگی مخاطب.</td>
+</tr>
+<tr>
+<td>vcard</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - اطلاعات مخاطب با فرمت vCard.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[ReplyKeyboardRemove, Keypad, InlineKeypad]</code></td>
+<td><strong>اختیاری</strong> - کیبورد یا صفحه‌کلید همراه پیام.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="get_file"><strong>get_file</strong></h3>
+<p>دریافت اطلاعات یک فایل با استفاده از شناسه آن.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>file_id</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - شناسه فایل.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>File</code> — شیء حاوی اطلاعات فایل.</p>
+<hr />
+<h3 id="answer_callback_query"><strong>answer_callback_query</strong></h3>
+<p>پاسخ به یک Callback Query.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>callback_query_id</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - شناسه Callback Query.</td>
+</tr>
+<tr>
+<td>text</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن پاسخ.</td>
+</tr>
+<tr>
+<td>show_alert</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - تعیین نمایش پاسخ به‌صورت هشدار.</td>
+</tr>
+<tr>
+<td>url</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - آدرس URL برای باز کردن.</td>
+</tr>
+<tr>
+<td>cache_time</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت‌زمان نگهداری پاسخ در حافظه کش.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت، <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="edit_message_text"><strong>edit_message_text</strong></h3>
+<p>ویرایش متن یک پیام موجود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اختیاری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام.</td>
+</tr>
+<tr>
+<td>text</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - متن جدید پیام.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی متن.</td>
+</tr>
+<tr>
+<td>entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های متنی پیام.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>InlineKeypad</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید Inline جدید پیام.</td>
+</tr>
+<tr>
+<td>disable_web_page_preview</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - غیرفعال‌کردن پیش‌نمایش لینک‌ها.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Union[Message, bool]</code> — در صورت دریافت نتیجه از نوع <code>dict</code>، شیء <code>Message</code> و در غیر این صورت <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="edit_message_caption"><strong>edit_message_caption</strong></h3>
+<p>ویرایش کپشن یک پیام موجود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اختیاری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام.</td>
+</tr>
+<tr>
+<td>inline_message_id</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام Inline.</td>
+</tr>
+<tr>
+<td>caption</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - کپشن جدید پیام.</td>
+</tr>
+<tr>
+<td>parse_mode</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - حالت پردازش قالب‌بندی کپشن.</td>
+</tr>
+<tr>
+<td>caption_entities</td>
+<td><code>List[MessageEntity]</code></td>
+<td><strong>اختیاری</strong> - فهرست موجودیت‌های متنی کپشن.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>InlineKeypad</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید Inline جدید پیام.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Union[Message, bool]</code> — در صورت دریافت نتیجه از نوع <code>dict</code>، شیء <code>Message</code> و در غیر این صورت <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="edit_message_reply_markup"><strong>edit_message_reply_markup</strong></h3>
+<p>ویرایش صفحه‌کلید Inline یک پیام موجود.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اختیاری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام.</td>
+</tr>
+<tr>
+<td>inline_message_id</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام Inline.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>InlineKeypad</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید Inline جدید پیام.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Union[Message, bool]</code> — در صورت دریافت نتیجه از نوع <code>dict</code>، شیء <code>Message</code> و در غیر این صورت <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="delete_message"><strong>delete_message</strong></h3>
+<p>حذف یک پیام از گفتگو.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اجباری</strong> - شناسه پیام موردنظر برای حذف.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — در صورت موفقیت، <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="send_sticker"><strong>send_sticker</strong></h3>
+<p>ارسال استیکر به یک گفتگو.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>sticker</td>
+<td><code>str</code></td>
+<td><strong>اجباری</strong> - مسیر فایل استیکر در حالت ارسال فایل محلی، یا شناسه/آدرس فایل در حالت ارسال غیرمحلی.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>Union[InlineKeypad, Keypad, ReplyKeyboardRemove]</code></td>
+<td><strong>اختیاری</strong> - کیبورد یا صفحه‌کلید همراه پیام.</td>
+</tr>
+<tr>
+<td>is_local_file</td>
+<td><code>bool</code></td>
+<td><strong>اختیاری</strong> - مشخص می‌کند استیکر از فایل محلی ارسال شود یا خیر. مقدار پیش‌فرض <code>False</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Message</code> — شیء پیام ارسال‌شده.</p>
+<hr />
+<h3 id="send_media_group"><strong>send_media_group</strong></h3>
+<p>ارسال چند رسانه به‌صورت یک گروه در یک گفتگو.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اجباری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>media</td>
+<td><code>List[Union[InputMediaAudio, InputMediaDocument, InputMediaPhoto, InputMediaVideo]]</code></td>
+<td><strong>اجباری</strong> - فهرست رسانه‌ها برای ارسال. تمام آیتم‌ها باید از یک نوع باشند و تعداد آن‌ها بین ۲ تا ۱۰ باشد.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>List[Message]</code> — فهرستی از اشیای پیام ارسال‌شده.</p>
+<hr />
+<h3 id="edit_message_media"><strong>edit_message_media</strong></h3>
+<p>ویرایش رسانه یک پیام موجود با استفاده از یک فایل محلی.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>media</td>
+<td><code>Union[InputMediaAudio, InputMediaDocument, InputMediaPhoto, InputMediaVideo, InputMediaAnimation]</code></td>
+<td><strong>اجباری</strong> - رسانه جدید برای جایگزینی؛ باید فایل محلی باشد و <code>is_local_file</code> آن برابر <code>True</code> باشد.</td>
+</tr>
+<tr>
+<td>chat_id</td>
+<td><code>Union[int, str]</code></td>
+<td><strong>اختیاری</strong> - شناسه گفتگو.</td>
+</tr>
+<tr>
+<td>message_id</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - شناسه پیام موردنظر.</td>
+</tr>
+<tr>
+<td>reply_markup</td>
+<td><code>InlineKeypad</code></td>
+<td><strong>اختیاری</strong> - صفحه‌کلید Inline جدید پیام.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>Union[Message, bool]</code> — در صورت دریافت نتیجه از نوع <code>dict</code>، شیء <code>Message</code> و در غیر این صورت <code>True</code> برمی‌گرداند.</p>
+<hr />
+<h3 id="set_my_commands"><strong>set_my_commands</strong></h3>
+<p>تنظیم فهرست دستورهای بات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>commands</td>
+<td><code>List[BotCommand]</code></td>
+<td><strong>اجباری</strong> - فهرست دستورهای بات؛ حداکثر ۱۰۰ دستور.</td>
+</tr>
+<tr>
+<td>scope</td>
+<td><code>Union[BotCommandScopeAllPrivateChats, BotCommandScopeChat, BotCommandScopeDefault]</code></td>
+<td><strong>اختیاری</strong> - محدوده اعمال دستورها.</td>
+</tr>
+<tr>
+<td>language_code</td>
+<td><code>Optional[str]</code></td>
+<td><strong>اختیاری</strong> - کد زبان دستورها.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — نتیجه تبدیل‌شده پاسخ درخواست به مقدار بولی.</p>
+<hr />
+<h3 id="delete_my_commands"><strong>delete_my_commands</strong></h3>
+<p>حذف فهرست دستورهای تنظیم‌شده بات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scope</td>
+<td><code>Union[BotCommandScopeAllPrivateChats, BotCommandScopeChat, BotCommandScopeDefault]</code></td>
+<td><strong>اختیاری</strong> - محدوده دستورهایی که باید حذف شوند.</td>
+</tr>
+<tr>
+<td>language_code</td>
+<td><code>Optional[str]</code></td>
+<td><strong>اختیاری</strong> - کد زبان دستورهایی که باید حذف شوند.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>bool</code> — نتیجه تبدیل‌شده پاسخ درخواست به مقدار بولی.</p>
+<hr />
+<h3 id="get_my_commands"><strong>get_my_commands</strong></h3>
+<p>دریافت فهرست دستورهای تنظیم‌شده بات.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scope</td>
+<td><code>Union[BotCommandScopeAllPrivateChats, BotCommandScopeChat, BotCommandScopeDefault]</code></td>
+<td><strong>اختیاری</strong> - محدوده دریافت دستورها.</td>
+</tr>
+<tr>
+<td>language_code</td>
+<td><code>Optional[str]</code></td>
+<td><strong>اختیاری</strong> - کد زبان دستورها.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>List[BotCommand]</code> — فهرستی از اشیای <code>BotCommand</code>.</p>
+<hr />
+<h3 id="run"><strong>run</strong></h3>
+<p>شروع اجرای بات و مدیریت چرخه دریافت و پردازش Updateها با استفاده از Webhook یا Long Polling.</p>
+<table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>نوع</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>timeout</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - مدت‌زمان انتظار برای دریافت Update در هر درخواست Long Polling. مقدار پیش‌فرض <code>15</code> است.</td>
+</tr>
+<tr>
+<td>sleep</td>
+<td><code>float</code></td>
+<td><strong>اختیاری</strong> - مدت‌زمان مکث بین درخواست‌های Long Polling در صورت دریافت‌نشدن Update. مقدار پیش‌فرض <code>0.7</code> است.</td>
+</tr>
+<tr>
+<td>webhook_path</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - مسیر دریافت درخواست‌های Webhook. مقدار پیش‌فرض <code>"/webhook"</code> است.</td>
+</tr>
+<tr>
+<td>webhook_port</td>
+<td><code>int</code></td>
+<td><strong>اختیاری</strong> - پورت اجرای سرور Webhook. مقدار پیش‌فرض <code>8000</code> است.</td>
+</tr>
+<tr>
+<td>webhook_host</td>
+<td><code>str</code></td>
+<td><strong>اختیاری</strong> - آدرس میزبان سرور Webhook. مقدار پیش‌فرض <code>"0.0.0.0"</code> است.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>خروجی:</strong> <code>None</code> — این متد خروجی‌ای برنمی‌گرداند.</p>
+<h2 id="_4">مثال استفاده</h2>
+<div class="language-python highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># pip install soroushpy[webhook]</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">Update</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.conditions</span><span class="w"> </span><span class="kn">import</span> <span class="n">text</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="kn">from</span><span class="w"> </span><span class="nn">soroushpy.exceptions</span><span class="w"> </span><span class="kn">import</span> <span class="n">APIError</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">WEBHOOK_URL</span> <span class="o">=</span> <span class="s2">"https://your-domain.com/webhook"</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">app</span> <span class="o">=</span> <span class="n">Client</span><span class="p">(</span><span class="s2">"BOT_TOKEN"</span><span class="p">,</span> <span class="n">use_webhook</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="nd">@app</span><span class="o">.</span><span class="n">on_update</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">hello_handler</span><span class="p">(</span><span class="n">update</span><span class="p">:</span> <span class="n">Update</span><span class="p">):</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>        <span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>        <span class="s2">"Hello!"</span><span class="p">,</span>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>        <span class="n">reply_to_message_id</span><span class="o">=</span><span class="n">update</span><span class="o">.</span><span class="n">message</span><span class="o">.</span><span class="n">message_id</span>
+<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>    <span class="p">)</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>
+<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>
+<a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+<a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>        <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">set_webhook</span><span class="p">(</span><span class="n">WEBHOOK_URL</span><span class="p">)</span>
+<a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>
+<a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>    <span class="k">except</span> <span class="n">APIError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Failed to set webhook: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>        <span class="k">return</span>
+<a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>
+<a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>    <span class="k">await</span> <span class="n">app</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
+<a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>        <span class="n">webhook_path</span><span class="o">=</span><span class="s2">"/webhook"</span><span class="p">,</span>
+<a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>        <span class="n">webhook_port</span><span class="o">=</span><span class="mi">8000</span><span class="p">,</span>
+<a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a>        <span class="n">webhook_host</span><span class="o">=</span><span class="s2">"0.0.0.0"</span>
+<a id="__codelineno-1-37" name="__codelineno-1-37" href="#__codelineno-1-37"></a>    <span class="p">)</span>
+<a id="__codelineno-1-38" name="__codelineno-1-38" href="#__codelineno-1-38"></a>
+<a id="__codelineno-1-39" name="__codelineno-1-39" href="#__codelineno-1-39"></a>
+<a id="__codelineno-1-40" name="__codelineno-1-40" href="#__codelineno-1-40"></a><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+<a id="__codelineno-1-41" name="__codelineno-1-41" href="#__codelineno-1-41"></a>
+<a id="__codelineno-1-42" name="__codelineno-1-42" href="#__codelineno-1-42"></a>
+<a id="__codelineno-1-43" name="__codelineno-1-43" href="#__codelineno-1-43"></a><span class="c1">#Replace `https://your-domain.com/webhook` with your public HTTPS webhook URL.</span>
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  برگشت به بالا
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="پاورقی" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="قبلی: Home">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                قبلی
+              </span>
+              <div class="md-ellipsis">
+                Home
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../models/" class="md-footer__link md-footer__link--next" aria-label="بعدی: Models">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                بعدی
+              </span>
+              <div class="md-ellipsis">
+                Models
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u06a9\u067e\u06cc \u0634\u062f", "clipboard.copy": "\u06a9\u067e\u06cc \u06a9\u0631\u062f\u0646", "search.result.more.one": "1 \u0645\u0648\u0631\u062f \u062f\u06cc\u06af\u0631 \u062f\u0631 \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647", "search.result.more.other": "# \u0645\u0648\u0631\u062f \u062f\u06cc\u06af\u0631 \u062f\u0631 \u0627\u06cc\u0646 \u0635\u0641\u062d\u0647", "search.result.none": "\u0633\u0646\u062f\u06cc \u06cc\u0627\u0641\u062a \u0646\u0634\u062f", "search.result.one": "1 \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f", "search.result.other": "# \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f", "search.result.placeholder": "\u0628\u0631\u0627\u06cc \u0634\u0631\u0648\u0639 \u062c\u0633\u062a\u062c\u0648 \u062a\u0627\u06cc\u067e \u06a9\u0646\u06cc\u062f", "search.result.term.missing": "\u0645\u0648\u062c\u0648\u062f \u0646\u06cc\u0633\u062a", "select.version": "\u0627\u0646\u062a\u062e\u0627\u0628 \u0648\u06cc\u0631\u0627\u06cc\u0634"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
